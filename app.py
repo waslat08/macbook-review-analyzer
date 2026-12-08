@@ -162,7 +162,7 @@ if st.button("Analyze reviews with AI", type="primary", disabled=not can_analyze
                 model="gpt-5-mini",
                 instructions=instructions,
                 input=user_input,
-                max_output_tokens=1100,
+                max_output_tokens=4500,
                 store=False,
             )
             report = response.output_text.strip()
